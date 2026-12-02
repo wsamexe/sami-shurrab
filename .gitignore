@@ -5,3 +5,4 @@ build/page.inlined.html
 build/paths.txt
 build/logo-*.html
 build/tmp*
+build/og.render.html
