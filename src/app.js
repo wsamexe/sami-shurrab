@@ -214,10 +214,10 @@ $('#langBtn').addEventListener('click', () => {
 
 /* ── theme: paper / night desk, revealed in a circle from the switch ── */
 const themeBtn = $('#themeBtn');
-const curTheme = () => root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+const curTheme = () => (root.dataset.mode === 'dark' ? 'dark' : 'light');
 themeBtn.addEventListener('click', () => {
   const next = curTheme() === 'dark' ? 'light' : 'dark';
-  const apply = () => { root.dataset.theme = next; store.set('sami-theme', next); };
+  const apply = () => { root.dataset.mode = next; store.set('sami-theme', next); };
   if (document.startViewTransition && !reduce) {
     const r = themeBtn.getBoundingClientRect();
     const x = r.left + r.width / 2, y = r.top + r.height / 2;
