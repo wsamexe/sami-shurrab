@@ -1,0 +1,483 @@
+<a class="skip" href="#main"><span class="ar">انتقل إلى المحتوى</span><span class="en">Skip to content</span></a>
+
+<!-- preloader: the logo is drawn the way the editor marks a page -->
+<div class="pl" id="pl" aria-hidden="true">
+  <div class="pl-in">
+%%LOGO_ANIM%%
+    <span class="pl-cap"><span class="ar">نراجع الصفحة…</span><span class="en">reviewing the page…</span></span>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" data-scroll aria-label="Sami Shurrab">
+      
+%%LOGO_INLINE%%
+
+      <span class="brand-name"><span class="ar">سامي شرّاب</span><span class="en">Sami Shurrab</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about" data-scroll data-nav="about"><span class="ar">عن سامي</span><span class="en">About</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
+      <a href="#results" data-scroll data-nav="results"><span class="ar">النتائج</span><span class="en">Results</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
+      <a href="#work" data-scroll data-nav="work"><span class="ar">دراسات الحالة</span><span class="en">Case studies</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
+      <a href="#fixes" data-scroll data-nav="fixes"><span class="ar">ماذا أصحّح</span><span class="en">What I fix</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
+      <a href="#contact" data-scroll data-nav="contact"><span class="ar">لنتحدّث</span><span class="en">Let’s talk</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
+    </nav>
+    <div class="hdr-tools">
+      <button class="tool" id="langBtn" type="button"><span class="ar" lang="en">EN</span><span class="en" lang="ar">ع</span><span class="sr"><span class="ar">Switch to English</span><span class="en">التبديل إلى العربية</span></span></button>
+      <button class="tool" id="themeBtn" type="button">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+        <span class="sr"><span class="ar">تبديل الوضع الليلي</span><span class="en">Toggle night mode</span></span>
+      </button>
+      <a class="btn btn-primary btn-sm" data-wa href="#contact">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.2-3.6A8 8 0 1 1 8.3 19z"/></svg>
+        <span class="ar">تواصل عبر واتساب</span><span class="en">WhatsApp me</span>
+      </a>
+      <button class="tool menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 8h16"/><path class="m2" d="M4 16h16"/></svg>
+        <span class="sr"><span class="ar">القائمة</span><span class="en">Menu</span></span>
+      </button>
+    </div>
+  </div>
+  <div class="hdr-progress" aria-hidden="true"><span id="prog"></span></div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#about" data-scroll><span class="num">01</span><span class="ar">عن سامي</span><span class="en">About</span></a>
+    <a href="#results" data-scroll><span class="num">02</span><span class="ar">النتائج</span><span class="en">Results</span></a>
+    <a href="#work" data-scroll><span class="num">03</span><span class="ar">دراسات الحالة</span><span class="en">Case studies</span></a>
+    <a href="#fixes" data-scroll><span class="num">04</span><span class="ar">ماذا أصحّح</span><span class="en">What I fix</span></a>
+    <a href="#process" data-scroll><span class="num">05</span><span class="ar">طريقة العمل</span><span class="en">How I work</span></a>
+    <a href="#contact" data-scroll><span class="num">06</span><span class="ar">لنتحدّث</span><span class="en">Let’s talk</span></a>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn btn-primary" data-wa href="#contact"><span class="ar">تواصل عبر واتساب</span><span class="en">WhatsApp me</span></a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="cue" id="cue" aria-hidden="true"><span class="ar">مرّر لترى التصحيح</span><span class="en">scroll to see the edit</span><span class="cue-line"></span></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="label" data-hero="fade"><span class="ar">SEO لمتاجر سلة وزد</span><span class="en">SEO for Salla &amp; Zid stores</span></p>
+          <h1 class="display" id="hero-h" data-split>
+            <span class="ar">سامي… لأن متجرك مكانه <span class="nw"><span class="mk" data-mk>في الأعلى</span>.</span></span>
+            <span class="en">Sami… because your store belongs <span class="nw"><span class="mk" data-mk>at the top</span>.</span></span>
+          </h1>
+          <p class="lede" data-hero="fade">
+            <span class="ar">أقرأ صفحات متجرك سطرًا سطرًا، وأشطب ما يضيّع عليك الزيارات، وأعيد كتابته بالكلمات التي يبحث بها عميلك في Google.</span>
+            <span class="en">I read your store line by line, strike out what loses you traffic, and rewrite it in the words your customers type into Google.</span>
+          </p>
+          <div class="hero-cta" data-hero="fade">
+            <a class="btn btn-primary" data-wa data-magnet href="#contact">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.2-3.6A8 8 0 1 1 8.3 19z"/></svg>
+              <span class="btn-lbl"><span><span class="ar">تواصل عبر واتساب</span><span class="en">Message me on WhatsApp</span></span><span aria-hidden="true"><span class="ar">مراجعة مجانية لمتجرك</span><span class="en">Free store review</span></span></span>
+            </a>
+            <a class="btn btn-secondary" href="#results" data-scroll data-magnet>
+              <span class="ar">شاهد النتائج</span><span class="en">See the results</span>
+              <svg class="ico ico-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </a>
+          </div>
+          <a class="proof" href="#work" data-scroll data-hero="fade">
+            <b class="num">+122.4%</b>
+            <span><span class="ar">نقرات من Google لمتجر أصيل خلال خمسة أشهر، والمصدر Search Console</span><span class="en">more Google clicks for Aseel in five months. Source: Search Console.</span></span>
+          </a>
+        </div>
+
+        <div class="serp-col" data-hero="serp">
+          <div class="serp" dir="rtl" lang="ar" aria-hidden="true">
+            <div class="serp-bar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+              <span id="qTyped">قهوة مختصة إثيوبية</span><span class="caret"></span>
+            </div>
+            <div class="serp-meta">About 1,240,000 results</div>
+            <div class="res-list" id="resList">
+              <div class="res" data-rank="1"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:32%"></span></div><span class="bar t" style="width:78%"></span><span class="bar" style="width:92%"></span><span class="bar" style="width:64%"></span><span class="res-rank">1</span></div>
+              <div class="res" data-rank="2"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:26%"></span></div><span class="bar t" style="width:62%"></span><span class="bar" style="width:88%"></span><span class="bar" style="width:52%"></span><span class="res-rank">2</span></div>
+              <div class="res" data-rank="3"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:38%"></span></div><span class="bar t" style="width:70%"></span><span class="bar" style="width:84%"></span><span class="bar" style="width:58%"></span><span class="res-rank">3</span></div>
+              <div class="res you" id="resYou">
+                <div class="res-site"><span class="res-fav"></span><span class="you-site"><b>متجرك</b>your-store.sa › coffee</span></div>
+                <div class="you-title">
+                  <span class="you-old strike" id="youOld">قهوة 250 جرام</span>
+                  <span class="you-new" id="youNew">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span>
+                </div>
+                <div class="you-desc">حبوب مختصة أحادية المصدر، تحميص فاتح…</div>
+                <span class="serp-tick" id="youTick"><svg class="tick-svg" viewBox="0 0 26 24"><path pathLength="1" d="M4 13 L10 19 L22 5"/></svg></span>
+                <div class="lens" id="lens"><span class="lens-n mk on" id="lensN">#1</span></div>
+                <span class="serp-note note" id="serpNote">← هنا يبحث العميل فعلًا</span>
+              </div>
+            </div>
+          </div>
+          <p class="serp-cap"><span class="ar">توضيح: عنوان منتج حقيقي من متجر أصيل، قبل التصحيح وبعده. الترتيب في الرسم للتوضيح فقط.</span><span class="en">Illustration: a real product title from Aseel, before and after the edit. The ranking in the drawing is illustrative.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marq inv" aria-hidden="true">
+    <div class="marq-row" id="marq">
+      <div class="marq-set">
+        <span class="marq-item"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">زد</span><span class="en">Zid</span></span><span class="marq-dot"></span>
+        <span class="marq-item lat">Google Search Console</span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">عناوين المنتجات</span><span class="en">Product titles</span></span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">الوصف التعريفي</span><span class="en">Meta descriptions</span></span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">أخطاء الفهرسة</span><span class="en">Indexing errors</span></span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">صفحات التصنيفات</span><span class="en">Category pages</span></span><span class="marq-dot"></span>
+        <span class="marq-item lat">CTR</span><span class="marq-dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ MANIFESTO ═══ -->
+  <section class="mani" id="manifesto" aria-label="Manifesto">
+    <div class="wrap">
+      <p class="label" style="margin-bottom:28px"><span class="ar">لماذا سامي</span><span class="en">Why Sami</span></p>
+      <p class="mani-text" id="mani">
+        <span class="ar">كثيرون يعدونك بـ <span class="mani-strike-wrap"><span class="strike" data-strike>«حلول SEO احترافية متكاملة»</span><span class="note mani-note" data-note>← وعد لا يعني شيئًا</span></span> ولا يفتحون صفحات متجرك أصلًا. أنا أقرأها سطرًا سطرًا: العنوان، والوصف، وصور المنتجات، وكل رابط داخلي. ثم أريك الفرق <span class="mk" data-mk>برقم من Search Console</span>.</span>
+        <span class="en">Plenty of people promise you <span class="mani-strike-wrap"><span class="strike" data-strike>“complete professional SEO solutions”</span><span class="note mani-note" data-note>← a promise that means nothing</span></span> and never open your store’s pages. I read them line by line: the title, the description, the product images, every internal link. Then I show you the difference <span class="mk" data-mk>with a number from Search Console</span>.</span>
+      </p>
+      <div class="mani-sign">
+        <img src="assets/sami-portrait.jpg" alt="" width="56" height="56" loading="lazy">
+        <p><b><span class="ar">سامي شرّاب</span><span class="en">Sami Shurrab</span></b><span class="muted"><span class="ar">أخصائي SEO لمتاجر سلة وزد</span><span class="en">E-commerce SEO for Salla and Zid</span></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESULTS ═══ -->
+  <section class="sec" id="results" aria-labelledby="res-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label"><span class="ar">النتائج</span><span class="en">Results</span></p>
+        <h2 class="h2" id="res-h" data-split><span class="ar">الأرقام كما هي في Search Console.</span><span class="en">The numbers, as Search Console shows them.</span></h2>
+        <p><span class="ar">لا أعرض رقمًا بلا مصدر. كل بطاقة تذكر المتجر والفترة.</span><span class="en">No number without a source. Every tile names the store and the period.</span></p>
+      </div>
+
+      <div class="stats">
+        <div class="tile big" data-tile>
+          <div>
+            <div class="num-v"><span class="mk" data-mk><span data-count="122.4" data-dec="1" data-pre="+" data-suf="%">+122.4%</span></span></div>
+          </div>
+          <div style="display:grid;gap:6px">
+            <div class="t-lbl"><span class="ar">نقرات أكثر من Google</span><span class="en">More clicks from Google</span></div>
+            <div class="t-src"><span class="ar">أصيل · Search Console · يوليو–نوفمبر 2025</span><span class="en">Aseel · Search Console · Jul–Nov 2025</span></div>
+            <span class="note" data-note><span class="ar">← خلال خمسة أشهر فقط</span><span class="en">← in just five months</span></span>
+          </div>
+        </div>
+        <div class="tile" data-tile>
+          <div class="num-v"><span data-count="73.7" data-dec="1" data-pre="+" data-suf="%">+73.7%</span></div>
+          <div class="t-lbl"><span class="ar">مرات الظهور</span><span class="en">Impressions</span></div>
+          <div class="t-src"><span class="ar">أصيل · يوليو–نوفمبر 2025</span><span class="en">Aseel · Jul–Nov 2025</span></div>
+        </div>
+        <div class="tile" data-tile>
+          <div class="num-v"><span data-count="27.3" data-dec="1" data-pre="+" data-suf="%">+27.3%</span></div>
+          <div class="t-lbl"><span class="ar">نسبة النقر CTR</span><span class="en">Click-through rate</span></div>
+          <div class="t-src"><span class="ar">أصيل · يوليو–نوفمبر 2025</span><span class="en">Aseel · Jul–Nov 2025</span></div>
+        </div>
+        <div class="tile wide" data-tile>
+          <div class="num-v"><span data-count="40" data-dec="0" data-suf="+">40+</span></div>
+          <div class="t-lbl"><span class="ar">خطأ فهرسة أُصلح</span><span class="en">Indexing errors fixed</span></div>
+          <div class="t-src"><span class="ar">أصيل · تقرير الفهرسة في Search Console</span><span class="en">Aseel · Search Console indexing report</span></div>
+        </div>
+
+        <div class="tile rank" data-tile id="rankTile">
+          <div class="rank-head">
+            <div style="display:grid;gap:4px">
+              <div class="t-lbl"><span class="ar">متوسط الترتيب في Google</span><span class="en">Average position in Google</span></div>
+              <div class="t-src"><span class="ar">أصيل · الرقم الأصغر أفضل</span><span class="en">Aseel · lower is better</span></div>
+            </div>
+            <div class="rank-vals">
+              <span class="from num">17.1</span>
+              <svg class="arr" viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10H3M10 3l-7 7 7 7"/></svg>
+              <span class="to num"><span id="rankTo">12</span><svg class="pen-svg" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" data-draw d="M70 6 C92 8 100 26 94 40 C86 56 46 60 22 54 C4 48 0 30 12 18 C24 6 52 2 80 10"/></svg></span>
+            </div>
+          </div>
+          <div class="track" aria-hidden="true">
+            <div class="track-line"></div>
+            <div class="track-fill" id="trackFill"></div>
+            <span class="tk" style="inset-inline-start:0%">20</span>
+            <span class="tk" style="inset-inline-start:26.32%">15</span>
+            <span class="tk" style="inset-inline-start:52.63%">10</span>
+            <span class="tk" style="inset-inline-start:78.95%">5</span>
+            <span class="tk" style="inset-inline-start:100%">1</span>
+            <span class="dot" style="inset-inline-start:15.26%"><span class="dot-lbl"><span class="ar">قبل</span><span class="en">Before</span></span></span>
+            <span class="dot now" id="dotNow" style="--x:42.11"><span class="dot-lbl"><span class="ar">بعد</span><span class="en">After</span></span></span>
+          </div>
+          <div class="track-legend">
+            <span><span class="ar">قبل: 1 مارس – 30 يونيو 2025</span><span class="en">Before: 1 Mar – 30 Jun 2025</span></span>
+            <span><span class="ar">بعد: 15 يوليو – 30 نوفمبر 2025</span><span class="en">After: 15 Jul – 30 Nov 2025</span></span>
+          </div>
+        </div>
+
+        <div class="tile clever" data-tile>
+          <div>
+            <p class="label">Clever</p>
+            <h3 class="h3"><span class="ar">متجر جديد، أول شهرين من الإطلاق</span><span class="en">A new store, first two months after launch</span></h3>
+          </div>
+          <div><div class="num-v"><span data-count="661" data-dec="0">661</span></div><span class="t-src"><span class="ar">نقرة</span><span class="en">clicks</span></span></div>
+          <div><div class="num-v"><span data-count="5.67" data-dec="2" data-suf="K">5.67K</span></div><span class="t-src"><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
+          <div><div class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></div><span class="t-src">CTR</span></div>
+          <div><div class="num-v"><span class="mk" data-mk><span data-count="6.8" data-dec="1">6.8</span></span></div><span class="t-src"><span class="ar">متوسط الترتيب</span><span class="en">average position</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CASE STUDIES ═══ -->
+  <section class="sec" id="work" aria-labelledby="work-h" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label"><span class="ar">دراسات الحالة</span><span class="en">Case studies</span></p>
+        <h2 class="h2" id="work-h" data-split><span class="ar">ثلاثة متاجر، وكل واحد له قصته.</span><span class="en">Three stores, each with its own story.</span></h2>
+      </div>
+
+      <div class="cases" id="cases">
+        <article class="case" style="--i:0">
+          <div class="case-meta">
+            <div class="case-top"><span class="case-year">2025</span><span class="chip live"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="chip"><span class="ar">يوليو–نوفمبر</span><span class="en">Jul–Nov</span></span></div>
+            <h3 class="case-name"><span class="ar">أصيل</span><span class="en">Aseel Roastery</span></h3>
+            <div class="case-role"><span><span class="ar">العمل</span><span class="en">Scope</span></span><span><span class="ar">تدقيق كامل · إعادة كتابة الصفحات · إصلاح الفهرسة</span><span class="en">Full audit · page rewrites · indexing fixes</span></span></div>
+            <span class="note" data-note><span class="ar">← كل الأرقام من Search Console</span><span class="en">← all from Search Console</span></span>
+          </div>
+          <div class="case-body">
+            <div class="ba">
+              <span class="ba-lbl"><span class="ar">قبل</span><span class="en">Before</span></span>
+              <p><span class="strike" data-strike><span class="ar">بلا بيانات وصفية، وأكثر من 40 خطأ فهرسة، وصفحات منتجات فقيرة.</span><span class="en">No metadata, 40+ indexing errors, thin product pages.</span></span></p>
+            </div>
+            <div class="ba">
+              <span class="ba-lbl ok">✓ <span class="ar">بعد</span><span class="en">After</span></span>
+              <p><span class="ar">أُعيدت كتابة كل صفحة، وأُصلحت أخطاء الفهرسة، و<span class="mk" data-mk>ارتفعت النقرات 122.4%</span>.</span><span class="en">Every page rewritten, indexing errors fixed, and <span class="mk" data-mk>organic clicks rose 122.4%</span>.</span></p>
+            </div>
+            <div class="case-stats">
+              <div class="cs"><span class="num-v"><span data-count="73.7" data-dec="1" data-pre="+" data-suf="%">+73.7%</span></span><span><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
+              <div class="cs"><span class="num-v"><span data-count="27.3" data-dec="1" data-pre="+" data-suf="%">+27.3%</span></span><span>CTR</span></div>
+              <div class="cs"><span class="num-v">17.1 → 12</span><span><span class="ar">متوسط الترتيب</span><span class="en">avg. position</span></span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" style="--i:1">
+          <div class="case-meta">
+            <div class="case-top"><span class="case-year">2025</span><span class="chip live"><span class="ar">متجر جديد</span><span class="en">New store</span></span><span class="chip"><span class="ar">أول شهرين</span><span class="en">First 2 months</span></span></div>
+            <h3 class="case-name">Clever</h3>
+            <div class="case-role"><span><span class="ar">العمل</span><span class="en">Scope</span></span><span><span class="ar">SEO من يوم الإطلاق: العناوين، والبيانات الوصفية، والفهرسة</span><span class="en">SEO from launch day: titles, metadata, indexing</span></span></div>
+            <span class="note" data-note><span class="ar">← بداية صحيحة من أول يوم</span><span class="en">← started right on day one</span></span>
+          </div>
+          <div class="case-body">
+            <div class="ba">
+              <span class="ba-lbl"><span class="ar">البداية</span><span class="en">Starting point</span></span>
+              <p><span class="ar">متجر جديد بلا تاريخ في Google، ولا زيارات من البحث.</span><span class="en">A brand-new store with no history in Google and no search traffic.</span></p>
+            </div>
+            <div class="ba">
+              <span class="ba-lbl ok">✓ <span class="ar">بعد شهرين</span><span class="en">After two months</span></span>
+              <p><span class="ar">661 نقرة و5.67K ظهور، و<span class="mk" data-mk>متوسط ترتيب 6.8</span>، أي في الصفحة الأولى.</span><span class="en">661 clicks, 5.67K impressions and <span class="mk" data-mk>an average position of 6.8</span>, on page one.</span></p>
+            </div>
+            <div class="case-stats">
+              <div class="cs"><span class="num-v"><span data-count="661" data-dec="0">661</span></span><span><span class="ar">نقرة</span><span class="en">clicks</span></span></div>
+              <div class="cs"><span class="num-v"><span data-count="5.67" data-dec="2" data-suf="K">5.67K</span></span><span><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
+              <div class="cs"><span class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></span><span>CTR</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" style="--i:2">
+          <div class="case-meta">
+            <div class="case-top"><span class="case-year">2026</span><span class="chip wip"><span class="ar">قيد العمل</span><span class="en">In progress</span></span></div>
+            <h3 class="case-name"><span class="ar">الناسج</span><span class="en">Al-Nasej</span></h3>
+            <div class="case-role"><span><span class="ar">العمل</span><span class="en">Scope</span></span><span><span class="ar">تدقيق وتصحيح الصفحات</span><span class="en">Audit and page corrections</span></span></div>
+            <span class="note" data-note><span class="ar">← الأرقام تُنشر حين تكتمل</span><span class="en">← numbers go up once they’re in</span></span>
+          </div>
+          <div class="case-body">
+            <div class="ba">
+              <span class="ba-lbl"><span class="ar">الحالة</span><span class="en">Status</span></span>
+              <p><span class="ar">العمل جارٍ الآن. لن أنشر رقمًا قبل أن يظهر في Search Console.</span><span class="en">Work is under way. I won’t publish a number before Search Console shows it.</span></p>
+            </div>
+            <div class="wip-lines" aria-hidden="true"><span class="bar" style="width:92%"></span><span class="bar" style="width:76%"></span><span class="bar" style="width:84%"></span><span class="bar" style="width:40%"></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ WHAT I FIX ═══ -->
+  <section class="sec" id="fixes" aria-labelledby="fix-h">
+    <div class="wrap">
+      <div class="fix-grid" id="fixGrid">
+        <div>
+          <div class="sec-head" style="margin-bottom:32px">
+            <p class="label"><span class="ar">ماذا أصحّح</span><span class="en">What I fix</span></p>
+            <h2 class="h2" id="fix-h" data-split><span class="ar">أربعة أسطر تصنع الفرق في كل متجر.</span><span class="en">Four lines that make the difference in every store.</span></h2>
+          </div>
+          <ol class="fix-list" id="fixList">
+            <li class="fix-item"><span class="num">1</span><h3><span class="ar">البيانات الوصفية</span><span class="en">Metadata</span></h3><p><span class="ar">أكتب عنوان الصفحة ووصفها كما يظهران في Google، لكل صفحة، حتى يقرأهما العميل ويضغط.</span><span class="en">I write each page’s title and description as they appear in Google, so the customer reads them and clicks.</span></p></li>
+            <li class="fix-item"><span class="num">2</span><h3><span class="ar">الفهرسة</span><span class="en">Indexing</span></h3><p><span class="ar">أراجع تقرير الفهرسة في Search Console، وأصلح ما يمنع Google من رؤية صفحاتك.</span><span class="en">I go through the Search Console indexing report and fix whatever stops Google from seeing your pages.</span></p></li>
+            <li class="fix-item"><span class="num">3</span><h3><span class="ar">صفحات المنتجات والتصنيفات</span><span class="en">Product and category pages</span></h3><p><span class="ar">أعيد كتابة الصفحات الفقيرة بمحتوى يجيب عن أسئلة العميل قبل الشراء.</span><span class="en">I rewrite thin pages with copy that answers the customer’s questions before they buy.</span></p></li>
+            <li class="fix-item"><span class="num">4</span><h3><span class="ar">عناوين المنتجات</span><span class="en">Product titles</span></h3><p><span class="ar">أختار الكلمات التي يكتبها العميل فعلًا، وأضعها في عنوان المنتج.</span><span class="en">I pick the words customers actually type and put them in the product title.</span></p></li>
+          </ol>
+        </div>
+
+        <div class="audit" id="audit">
+          <div class="audit-hd"><p class="label"><span class="ar">تقرير التدقيق · متجر أصيل</span><span class="en">Audit report · Aseel</span></p><span class="label num">2025</span></div>
+          <div class="audit-row">
+            <span class="ar-l"><span class="ar">البيانات الوصفية</span><span class="en">Metadata</span></span>
+            <div class="aft-wrap"><span class="bef"><span class="strike" data-step-strike><span class="ar">غير موجودة</span><span class="en">Missing</span></span></span><span class="aft" data-step-after><span class="ar">عنوان ووصف لكل صفحة</span><span class="en">A title and description for every page</span></span></div>
+            <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
+          </div>
+          <div class="audit-row">
+            <span class="ar-l"><span class="ar">الفهرسة</span><span class="en">Indexing</span></span>
+            <div class="aft-wrap"><span class="bef"><span class="strike" data-step-strike><span class="ar">أكثر من 40 خطأ في Search Console</span><span class="en">40+ errors in Search Console</span></span></span><span class="aft" data-step-after><span class="ar"><span class="mk" data-step-mk>أُصلحت كلها</span></span><span class="en"><span class="mk" data-step-mk>All fixed</span></span></span></div>
+            <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
+          </div>
+          <div class="audit-row">
+            <span class="ar-l"><span class="ar">صفحات المنتجات</span><span class="en">Product pages</span></span>
+            <div class="aft-wrap"><span class="bef"><span class="strike" data-step-strike><span class="ar">فقيرة بالمحتوى</span><span class="en">Thin content</span></span></span><span class="aft" data-step-after><span class="ar">أُعيدت كتابتها صفحةً صفحة</span><span class="en">Rewritten page by page</span></span></div>
+            <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
+          </div>
+          <div class="audit-row">
+            <span class="ar-l"><span class="ar">عنوان منتج</span><span class="en">A product title</span></span>
+            <div class="aft-wrap"><span class="bef" lang="ar"><span class="strike" data-step-strike>قهوة 250 جرام</span></span><span class="aft" data-step-after lang="ar">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span></div>
+            <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
+          </div>
+          <div class="audit-foot"><span class="note" data-step-note><span class="ar">← هنا يبحث العميل فعلًا</span><span class="en">← this is what customers search</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROCESS ═══ -->
+  <section class="sec proc" id="process" aria-labelledby="proc-h" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label"><span class="ar">طريقة العمل</span><span class="en">How I work</span></p>
+        <h2 class="h2" id="proc-h" data-split><span class="ar">من أول رسالة إلى أول تقرير.</span><span class="en">From the first message to the first report.</span></h2>
+      </div>
+      <div class="steps" id="steps">
+        <svg class="proc-path" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path id="procPath" pathLength="1" d="M20 36 C140 6 190 70 300 40 S 470 6 540 38 S 700 74 790 36 S 930 10 990 40"/></svg>
+        <span class="vline" id="vline" aria-hidden="true"></span>
+        <div class="step"><span class="step-n">1<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 6 C86 10 98 34 94 56 C90 82 62 98 38 92 C12 86 2 60 8 38 C14 16 36 4 66 10"/></svg></span><h3><span class="ar">أقرأ</span><span class="en">I read</span></h3><p><span class="ar">ترسل لي رابط متجرك، فأفتح Search Console وأقرأ أهم الصفحات. المراجعة الأولى مجانية.</span><span class="en">You send me your store’s link. I open Search Console and read your key pages. The first review is free.</span></p></div>
+        <div class="step"><span class="step-n">2<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 6 C86 10 98 34 94 56 C90 82 62 98 38 92 C12 86 2 60 8 38 C14 16 36 4 66 10"/></svg></span><h3><span class="ar">أشطب وأصحّح</span><span class="en">I strike and fix</span></h3><p><span class="ar">أرسل لك ما وجدت سطرًا سطرًا، ثم أبدأ التصحيح على المتجر نفسه.</span><span class="en">I send you what I found, line by line, then start fixing it on the store itself.</span></p></div>
+        <div class="step"><span class="step-n">3<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 6 C86 10 98 34 94 56 C90 82 62 98 38 92 C12 86 2 60 8 38 C14 16 36 4 66 10"/></svg></span><h3><span class="ar">أقيس</span><span class="en">I measure</span></h3><p><span class="ar">أتابع النقرات والظهور ومتوسط الترتيب في Search Console أسبوعًا بأسبوع.</span><span class="en">I track clicks, impressions and average position in Search Console, week by week.</span></p></div>
+        <div class="step"><span class="step-n">4<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M58 6 C86 10 98 34 94 56 C90 82 62 98 38 92 C12 86 2 60 8 38 C14 16 36 4 66 10"/></svg></span><h3><span class="ar">أريك الفرق</span><span class="en">I show you</span></h3><p><span class="ar">تقرير شهري: قبل ← بعد، بالأرقام والتواريخ.</span><span class="en">A monthly report: before → after, with numbers and dates.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="photo-col">
+          <figure class="photo" id="photo" style="margin-block:0">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="photo-img"><img src="assets/sami-portrait.jpg" alt="سامي شرّاب" width="1200" height="1600" loading="lazy" id="photoImg"></div>
+            <figcaption class="photo-cap"><span class="ar">سامي، على مكتب التدقيق</span><span class="en">Sami, at the editing desk</span></figcaption>
+          </figure>
+        </div>
+        <div class="about-copy">
+          <p class="label"><span class="ar">عن سامي</span><span class="en">About</span></p>
+          <h2 class="h2" id="about-h" data-split><span class="ar">أعمل على متجرك <span class="mk" data-mk>كما يعمل المحرّر</span>.</span><span class="en">I work on your store <span class="mk" data-mk>the way an editor works</span>.</span></h2>
+          <p><span class="ar">أنا سامي شرّاب، أخصائي SEO لمتاجر سلة وزد. لا أبيع باقات جاهزة. أقرأ متجرك كمسودة: أحدّد ما يهم، وأشطب ما يضيّع الزيارات، وأكتب ملاحظاتي على الهامش، ثم أصحّح.</span><span class="en">I’m Sami Shurrab, an SEO specialist for Salla and Zid stores. I don’t sell ready-made packages. I read your store like a draft: I mark what matters, strike what loses visits, write my notes in the margin, then fix it.</span></p>
+          <p><span class="ar">اسمي يعني العالي الرفيع. ولهذا أعمل على شيء واحد: أن يرتفع متجرك في نتائج Google.</span><span class="en">My name, Sami, means “the high one” in Arabic. So I work on one thing: getting your store higher in Google.</span></p>
+          <span class="note" data-note><span class="ar">← شخص واحد يقرأ متجرك، وليس شركة</span><span class="en">← one person reads your store, not an agency</span></span>
+          <dl class="facts">
+            <div><dt><span class="ar">التخصص</span><span class="en">Focus</span></dt><dd><span class="ar">SEO للمتاجر الإلكترونية</span><span class="en">E-commerce SEO</span></dd></div>
+            <div><dt><span class="ar">المنصات</span><span class="en">Platforms</span></dt><dd><span class="ar">سلة · زد</span><span class="en">Salla · Zid</span></dd></div>
+            <div><dt><span class="ar">مصدر الأرقام</span><span class="en">Where numbers come from</span></dt><dd>Google Search Console</dd></div>
+            <div><dt><span class="ar">التواصل</span><span class="en">Contact</span></dt><dd><span class="ar">واتساب، ردّ مباشر مني</span><span class="en">WhatsApp, answered by me</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="faq-grid">
+        <div class="sec-head" style="margin-bottom:0">
+          <p class="label"><span class="ar">أسئلة قبل أن تبدأ</span><span class="en">Before you start</span></p>
+          <h2 class="h2" id="faq-h" data-split><span class="ar">إجابات مباشرة، بلا وعود.</span><span class="en">Straight answers, no promises.</span></h2>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <div class="qa" data-open>
+            <button type="button" aria-expanded="true" aria-controls="qa1" id="qa1b"><span><span class="ar">هل تضمن لي المركز الأول في Google؟</span><span class="en">Do you guarantee the first position in Google?</span></span><span class="pm" aria-hidden="true"></span></button>
+            <div class="qa-a" id="qa1" role="region" aria-labelledby="qa1b"><div><p><span class="ar">لا. لا أحد يملك Google، ومن يضمن لك المركز الأول يبيعك وعدًا. ما أضمنه هو عمل تراه في كل صفحة، وأرقام تراها بنفسك في Search Console.</span><span class="en">No. Nobody owns Google, and anyone who guarantees first place is selling you a promise. What I guarantee is work you can see on every page, and numbers you can check yourself in Search Console.</span></p></div></div>
+          </div>
+          <div class="qa">
+            <button type="button" aria-expanded="false" aria-controls="qa2" id="qa2b"><span><span class="ar">متى تظهر النتائج؟</span><span class="en">When will I see results?</span></span><span class="pm" aria-hidden="true"></span></button>
+            <div class="qa-a" id="qa2" role="region" aria-labelledby="qa2b"><div><p><span class="ar">SEO عمل تراكمي. في متجر أصيل قسنا الفرق على خمسة أشهر، وفي Clever ظهرت الأرقام في أول شهرين. التقرير الشهري يريك أين وصلنا في كل مرحلة.</span><span class="en">SEO compounds. For Aseel we measured the difference over five months; for Clever the numbers showed in the first two. The monthly report shows you where things stand at every stage.</span></p></div></div>
+          </div>
+          <div class="qa">
+            <button type="button" aria-expanded="false" aria-controls="qa3" id="qa3b"><span><span class="ar">لماذا سلة وزد تحديدًا؟</span><span class="en">Why Salla and Zid specifically?</span></span><span class="pm" aria-hidden="true"></span></button>
+            <div class="qa-a" id="qa3" role="region" aria-labelledby="qa3b"><div><p><span class="ar">لأنني أعرف ما يمكن تعديله في كل منصة وما لا يمكن، فلا أضيّع وقتك في توصيات لا تُطبَّق.</span><span class="en">Because I know what each platform lets you change and what it doesn’t, so I don’t waste your time on advice you can’t apply.</span></p></div></div>
+          </div>
+          <div class="qa">
+            <button type="button" aria-expanded="false" aria-controls="qa4" id="qa4b"><span><span class="ar">ماذا أحتاج لأبدأ؟</span><span class="en">What do I need to get started?</span></span><span class="pm" aria-hidden="true"></span></button>
+            <div class="qa-a" id="qa4" role="region" aria-labelledby="qa4b"><div><p><span class="ar">رابط متجرك فقط. أراجعه مجانًا وأرسل لك أهم ما وجدت. إن قررنا العمل معًا، أطلب صلاحية الاطلاع على Search Console.</span><span class="en">Just your store’s link. I review it for free and send you the most important findings. If we decide to work together, I’ll ask for read access to Search Console.</span></p></div></div>
+          </div>
+          <div class="qa">
+            <button type="button" aria-expanded="false" aria-controls="qa5" id="qa5b"><span><span class="ar">كيف أعرف أن العمل نجح؟</span><span class="en">How do I know it worked?</span></span><span class="pm" aria-hidden="true"></span></button>
+            <div class="qa-a" id="qa5" role="region" aria-labelledby="qa5b"><div><p><span class="ar">من الأرقام، لا من كلامي. كل شهر أرسل لك مقارنة قبل ← بعد من Search Console، مع التواريخ.</span><span class="en">From the numbers, not from me. Every month I send you a before → after comparison from Search Console, with dates.</span></p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══ CONTACT ═══ -->
+<footer class="foot inv" id="contact" aria-labelledby="foot-h">
+  <div class="wrap foot-in">
+    <div class="fsearch-wrap" aria-hidden="true">
+      <div class="fsearch" dir="ltr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        <span><span id="fsTyped">sami</span><span class="fs-ghost" id="fsGhost"> seo</span><span class="caret"></span></span>
+      </div>
+      <ul class="fs-sugg" dir="ltr" id="fsSugg">
+        <li class="hl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span><b>sami</b> seo</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span><b>sami</b> seo salla</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span><b>sami</b> seo zid</span></li>
+      </ul>
+    </div>
+
+    <div class="foot-main">
+      <h2 class="foot-h" id="foot-h" data-split>
+        <span class="ar">لنتحدّث. متجرك مكانه <span class="nw"><span class="mk" data-mk>في الأعلى</span>.</span></span>
+        <span class="en">Let’s talk. Your store belongs <span class="nw"><span class="mk" data-mk>at the top</span>.</span></span>
+      </h2>
+      <div class="foot-side">
+        <p><span class="ar">أرسل لي رابط متجرك على واتساب، وأرسل لك مراجعة مجانية بأهم ما وجدت.</span><span class="en">Send me your store’s link on WhatsApp and I’ll send back a free review of the most important findings.</span></p>
+        <div><a class="btn btn-primary" data-wa data-magnet href="#contact">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.2-3.6A8 8 0 1 1 8.3 19z"/></svg>
+          <span class="ar">اطلب مراجعة مجانية</span><span class="en">Get a free store review</span>
+        </a></div>
+        <div class="wa-num" id="waNum" hidden><span class="muted"><span class="ar">واتساب:</span><span class="en">WhatsApp:</span></span><code id="waNumTxt"></code><button class="copy" type="button" id="copyBtn"><span class="ar">نسخ</span><span class="en">Copy</span></button></div>
+      </div>
+    </div>
+
+    <div class="foot-bar">
+      <a class="brand" href="#top" data-scroll aria-label="Sami Shurrab">
+%%LOGO_INLINE%%
+</a>
+      <span><span class="ar">© 2026 سامي شرّاب · SEO لمتاجر سلة وزد</span><span class="en">© 2026 Sami Shurrab · SEO for Salla &amp; Zid stores</span></span>
+      <a class="top-btn" href="#top" data-scroll>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        <span class="ar">إلى الأعلى، حيث يجب أن يكون متجرك</span><span class="en">Back to the top, where your store belongs</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn-primary" data-wa href="#contact">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.2-3.6A8 8 0 1 1 8.3 19z"/></svg>
+    <span class="ar">تواصل عبر واتساب: مراجعة مجانية</span><span class="en">WhatsApp me: free store review</span>
+  </a>
+</div>

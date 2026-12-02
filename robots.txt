@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wsamexe.github.io/sami-shurrab/sitemap.xml
