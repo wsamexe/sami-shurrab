@@ -10,8 +10,8 @@
 const CONFIG = {
   whatsapp: '966551386723',
   message: {
-    ar: 'مرحبًا سامي، أريد مراجعة مجانية لمتجري: ',
-    en: "Hi Sami, I'd like a free review of my store: "
+    ar: 'مرحبًا سامي، أريد مراجعة مجانية لثلاث صفحات من متجري: ',
+    en: "Hi Sami, I'd like a free review of three pages of my store: "
   }
 };
 
@@ -48,13 +48,13 @@ function updateWA() {
 }
 updateWA();
 
-const copyBtn = $('#copyBtn');
-if (copyBtn) copyBtn.addEventListener('click', () => {
-  const txt = $('#waNumTxt').textContent;
-  const done = () => { copyBtn.dataset.done = '1'; copyBtn.firstElementChild.textContent = 'تم النسخ'; copyBtn.lastElementChild.textContent = 'Copied'; };
-  const fallback = () => { const r = document.createRange(); r.selectNodeContents($('#waNumTxt')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
-  try { navigator.clipboard.writeText(txt).then(done, fallback); } catch (e) { fallback(); }
-});
+$$('.copy[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+  const src = document.getElementById(btn.dataset.copy);
+  if (!src) return;
+  const done = () => { btn.firstElementChild.textContent = 'تم النسخ'; btn.lastElementChild.textContent = 'Copied'; };
+  const fallback = () => { const r = document.createRange(); r.selectNodeContents(src); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  try { navigator.clipboard.writeText(src.textContent).then(done, fallback); } catch (e) { fallback(); }
+}));
 
 /* ── split headings into words (never letters: Arabic must stay joined) ── */
 function splitWords(rootEl) {
@@ -442,7 +442,7 @@ cases.forEach(c => {
   G.set(s, { '--st': 0 }); G.set(m, { '--mk': 0 }); G.set(n, { '--p': 0 });
   const tl = G.timeline({ scrollTrigger: { trigger: c, start: 'top 72%', once: true } });
   tl.from($$('.case-top, .case-name, .case-role', c), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.08 }, 0)
-    .from($$('.ba, .case-stats, .wip-lines', c), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.1 }, 0.1)
+    .from($$('.ba, .case-stats, .cmp-wrap, .cmp-foot', c), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.1 }, 0.1)
     .to(s, { '--st': 1, duration: 0.7, ease: 'power2.inOut' }, 0.6)
     .to(m, { '--mk': 1, duration: 0.9, ease: 'power2.inOut' }, 1.1)
     .to(n, { '--p': 1, duration: 1.1, ease: 'power1.inOut' }, 1.5);
