@@ -4,7 +4,6 @@
 <div class="pl" id="pl" aria-hidden="true">
   <div class="pl-in">
 %%LOGO_ANIM%%
-    <span class="pl-cap"><span class="ar">نراجع الصفحة…</span><span class="en">reviewing the page…</span></span>
   </div>
 </div>
 
@@ -24,7 +23,7 @@
       <a href="#contact" data-scroll data-nav="contact"><span class="ar">لنتحدّث</span><span class="en">Let’s talk</span><svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 C30 2 62 8 98 3"/></svg></a>
     </nav>
     <div class="hdr-tools">
-      <button class="tool" id="langBtn" type="button"><span class="ar" lang="en">EN</span><span class="en" lang="ar">ع</span><span class="sr"><span class="ar">Switch to English</span><span class="en">التبديل إلى العربية</span></span></button>
+      <button class="tool" id="langBtn" type="button"><span class="ar" lang="en">EN</span><span class="en" lang="ar">ع</span><span class="sr"><span class="ar">Switch to English</span><span class="en">Switch to Arabic</span></span></button>
       <button class="tool" id="themeBtn" type="button">
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
@@ -84,37 +83,43 @@
               <svg class="ico ico-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
             </a>
           </div>
+          <div class="plats" data-hero="fade">
+            <span class="plats-lbl"><span class="ar">أعمل على</span><span class="en">I work on</span></span>
+            <span class="plat"><img src="assets/logo-salla.svg" alt="سلة Salla" width="58" height="24"></span>
+            <span class="plat"><img src="assets/logo-zid.svg" alt="زد Zid" width="88" height="24"></span>
+            <span class="plat"><img src="assets/logo-shopify.svg" alt="Shopify شوبيفاي" width="76" height="24"></span>
+          </div>
           <a class="proof" href="#work" data-scroll data-hero="fade">
             <b class="num">+122%</b>
-            <span><span class="ar">نقرات من Google لمحمصة أصيل (553 ← 1,230)، بين 15 يوليو و30 نوفمبر 2025، والمصدر Search Console</span><span class="en">more Google clicks for Aseel Roastery (553 → 1,230), 15 Jul – 30 Nov 2025. Source: Search Console.</span></span>
+            <span><span class="ar">نقرات أكثر من Google لمحمصة أصيل، بين 15 يوليو و30 نوفمبر 2025، والمصدر Search Console</span><span class="en">more Google clicks for Aseel Roastery, 15 Jul – 30 Nov 2025. Source: Search Console.</span></span>
           </a>
         </div>
 
         <div class="serp-col" data-hero="serp">
-          <div class="serp" dir="rtl" lang="ar" aria-hidden="true">
+          <div class="serp" aria-hidden="true">
             <div class="serp-bar">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
-              <span id="qTyped">قهوة مختصة إثيوبية</span><span class="caret"></span>
+              <span id="qTyped" data-ar="قهوة مختصة إثيوبية" data-en="ethiopian specialty coffee">قهوة مختصة إثيوبية</span><span class="caret"></span>
             </div>
-            <div class="serp-meta">About 1,240,000 results</div>
+            <div class="serp-meta"><span class="ar">حوالي 1,240,000 نتيجة</span><span class="en">About 1,240,000 results</span></div>
             <div class="res-list" id="resList">
               <div class="res" data-rank="1"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:32%"></span></div><span class="bar t" style="width:78%"></span><span class="bar" style="width:92%"></span><span class="bar" style="width:64%"></span><span class="res-rank">1</span></div>
               <div class="res" data-rank="2"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:26%"></span></div><span class="bar t" style="width:62%"></span><span class="bar" style="width:88%"></span><span class="bar" style="width:52%"></span><span class="res-rank">2</span></div>
               <div class="res" data-rank="3"><div class="res-site"><span class="res-fav"></span><span class="bar" style="width:38%"></span></div><span class="bar t" style="width:70%"></span><span class="bar" style="width:84%"></span><span class="bar" style="width:58%"></span><span class="res-rank">3</span></div>
               <div class="res you" id="resYou">
-                <div class="res-site"><span class="res-fav"></span><span class="you-site"><b>متجرك</b>your-store.sa › coffee</span></div>
+                <div class="res-site"><span class="res-fav"></span><span class="you-site"><b><span class="ar">متجرك</span><span class="en">Your store</span></b>your-store.sa › coffee</span></div>
                 <div class="you-title">
-                  <span class="you-old strike" id="youOld">قهوة 250 جرام</span>
-                  <span class="you-new" id="youNew">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span>
+                  <span class="you-old strike" id="youOld"><span class="ar">قهوة 250 جرام</span><span class="en">Coffee 250g</span></span>
+                  <span class="you-new" id="youNew"><span class="ar">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span><span class="en">Ethiopian Yirgacheffe Specialty Coffee — Light Roast 250g</span></span>
                 </div>
-                <div class="you-desc">حبوب مختصة أحادية المصدر، تحميص فاتح…</div>
+                <div class="you-desc"><span class="ar">حبوب مختصة أحادية المصدر، تحميص فاتح…</span><span class="en">Single-origin specialty beans, light roast…</span></div>
                 <span class="serp-tick" id="youTick"><svg class="tick-svg" viewBox="0 0 26 24"><path pathLength="1" d="M4 13 L10 19 L22 5"/></svg></span>
                 <div class="lens" id="lens"><span class="lens-n mk on" id="lensN">#1</span></div>
-                <span class="serp-note note" id="serpNote">← هنا يبحث العميل فعلًا</span>
+                <span class="serp-note note" id="serpNote"><span class="ar">← هنا يبحث العميل فعلًا</span><span class="en">← this is what customers search</span></span>
               </div>
             </div>
           </div>
-          <p class="serp-cap"><span class="ar">توضيح: عنوان منتج حقيقي من محمصة أصيل، قبل التصحيح وبعده. الترتيب في الرسم للتوضيح فقط.</span><span class="en">Illustration: a real product title from Aseel Roastery, before and after the edit. The ranking in the drawing is illustrative.</span></p>
+          <p class="serp-cap"><span class="ar">توضيح: عنوان منتج حقيقي من محمصة أصيل، قبل التصحيح وبعده. الترتيب في الرسم للتوضيح فقط.</span><span class="en">Illustration: a real product title from Aseel Roastery (translated from Arabic), before and after the edit. The ranking in the drawing is illustrative.</span></p>
         </div>
       </div>
     </div>
@@ -124,16 +129,16 @@
   <div class="marq inv" aria-hidden="true">
     <div class="marq-row" id="marq">
       <div class="marq-set">
-        <span class="marq-item"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="marq-dot"></span>
-        <span class="marq-item"><span class="ar">زد</span><span class="en">Zid</span></span><span class="marq-dot"></span>
-        <span class="marq-item"><span class="ar">شوبيفاي</span><span class="en">Shopify</span></span><span class="marq-dot"></span>
+        <span class="plat plat-lg"><img src="assets/logo-salla.svg" alt="" width="77" height="32"></span><span class="marq-dot"></span>
+        <span class="plat plat-lg"><img src="assets/logo-zid.svg" alt="" width="118" height="32"></span><span class="marq-dot"></span>
+        <span class="plat plat-lg"><img src="assets/logo-shopify.svg" alt="" width="102" height="32"></span><span class="marq-dot"></span>
         <span class="marq-item lat">Google Search Console</span><span class="marq-dot"></span>
         <span class="marq-item"><span class="ar">المدونة</span><span class="en">The blog</span></span><span class="marq-dot"></span>
         <span class="marq-item"><span class="ar">عناوين المنتجات</span><span class="en">Product titles</span></span><span class="marq-dot"></span>
         <span class="marq-item"><span class="ar">الوصف التعريفي</span><span class="en">Meta descriptions</span></span><span class="marq-dot"></span>
         <span class="marq-item"><span class="ar">أخطاء الفهرسة</span><span class="en">Indexing errors</span></span><span class="marq-dot"></span>
         <span class="marq-item"><span class="ar">صفحات التصنيفات</span><span class="en">Category pages</span></span><span class="marq-dot"></span>
-        <span class="marq-item lat">CTR</span><span class="marq-dot"></span>
+        <span class="marq-item"><span class="ar">نسبة النقر</span><span class="en">Click-through rate</span></span><span class="marq-dot"></span>
       </div>
     </div>
   </div>
@@ -180,7 +185,8 @@
         </div>
         <div class="tile" data-tile>
           <div class="num-v"><span data-count="27" data-dec="0" data-pre="+" data-suf="%">+27%</span></div>
-          <div class="t-lbl"><span class="ar">نسبة النقر CTR</span><span class="en">Click-through rate</span></div>
+          <div class="t-lbl"><span class="ar">نسبة النقر CTR</span><span class="en">Click-through rate (CTR)</span></div>
+          <div class="t-def"><span class="ar">من رأوا المتجر في Google فضغطوا عليه</span><span class="en">Share of people who saw the store in Google and clicked</span></div>
           <div class="t-src"><span class="ar">أصيل · <span dir="ltr">3.3% → 4.2%</span></span><span class="en">Aseel · 3.3% → 4.2%</span></div>
         </div>
         <div class="tile wide" data-tile>
@@ -225,7 +231,7 @@
           </div>
           <div><div class="num-v"><span data-count="661" data-dec="0">661</span></div><span class="t-src"><span class="ar">نقرة</span><span class="en">clicks</span></span></div>
           <div><div class="num-v"><span data-count="5.67" data-dec="2" data-suf="K">5.67K</span></div><span class="t-src"><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
-          <div><div class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></div><span class="t-src">CTR</span></div>
+          <div><div class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></div><span class="t-src"><span class="ar">CTR · نسبة النقر</span><span class="en">CTR · click-through rate</span></span></div>
           <div><div class="num-v"><span class="mk" data-mk><span data-count="6.8" data-dec="1">6.8</span></span></div><span class="t-src"><span class="ar">متوسط الترتيب</span><span class="en">average position</span></span></div>
         </div>
       </div>
@@ -243,7 +249,7 @@
       <div class="cases" id="cases">
         <article class="case" style="--i:0">
           <div class="case-meta">
-            <div class="case-top"><span class="case-year">2025</span><span class="chip live"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="chip"><span class="ar">قهوة مختصة</span><span class="en">Specialty coffee</span></span></div>
+            <div class="case-top"><span class="case-year">2025</span><span class="chip chip-logo"><img src="assets/logo-salla.svg" alt="سلة Salla" width="43" height="18"></span><span class="chip"><span class="ar">قهوة مختصة</span><span class="en">Specialty coffee</span></span></div>
             <h3 class="case-name"><span class="ar">محمصة أصيل</span><span class="en">Aseel Roastery</span></h3>
             <div class="case-role"><span><span class="ar">العمل</span><span class="en">Scope</span></span><span><span class="ar">إصلاح الفهرسة · إعادة كتابة كل صفحة · بيانات وصفية من الصفر · ملف Google التجاري · دليلان عربيان طويلان في المدونة</span><span class="en">Indexing fixes · every page rewritten · metadata from scratch · Google Business Profile · two long Arabic blog guides</span></span></div>
             <span class="note" data-note><span class="ar">← كل الأرقام من Search Console</span><span class="en">← all from Search Console</span></span>
@@ -259,7 +265,7 @@
             </div>
             <div class="case-stats">
               <div class="cs"><span class="num-v"><span data-count="74" data-dec="0" data-pre="+" data-suf="%">+74%</span></span><span><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
-              <div class="cs"><span class="num-v"><span data-count="27" data-dec="0" data-pre="+" data-suf="%">+27%</span></span><span>CTR</span></div>
+              <div class="cs"><span class="num-v"><span data-count="27" data-dec="0" data-pre="+" data-suf="%">+27%</span></span><span><span class="ar">CTR · نسبة النقر</span><span class="en">CTR · click-through rate</span></span></div>
               <div class="cs"><span class="num-v">17.1 → 12</span><span><span class="ar">متوسط الترتيب</span><span class="en">avg. position</span></span></div>
             </div>
           </div>
@@ -267,7 +273,7 @@
 
         <article class="case" style="--i:1">
           <div class="case-meta">
-            <div class="case-top"><span class="case-year">2025</span><span class="chip live"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="chip"><span class="ar">أقمشة رجالية · متجر جديد</span><span class="en">Men’s fabrics · new store</span></span></div>
+            <div class="case-top"><span class="case-year">2025</span><span class="chip chip-logo"><img src="assets/logo-salla.svg" alt="سلة Salla" width="43" height="18"></span><span class="chip"><span class="ar">أقمشة رجالية · متجر جديد</span><span class="en">Men’s fabrics · new store</span></span></div>
             <h3 class="case-name">Clever</h3>
             <div class="case-role"><span><span class="ar">العمل</span><span class="en">Scope</span></span><span><span class="ar">أساس SEO قبل الإطلاق باللغتين · روابط وبيانات وصفية ونصوص صور · مقال محوري في المدونة</span><span class="en">SEO foundation before launch, in two languages · URLs, metadata, image text · a pillar blog article</span></span></div>
             <span class="note" data-note><span class="ar">← الأساس جاهز قبل الإطلاق</span><span class="en">← foundation ready before launch</span></span>
@@ -284,14 +290,14 @@
             <div class="case-stats">
               <div class="cs"><span class="num-v"><span data-count="661" data-dec="0">661</span></span><span><span class="ar">نقرة</span><span class="en">clicks</span></span></div>
               <div class="cs"><span class="num-v"><span data-count="5.67" data-dec="2" data-suf="K">5.67K</span></span><span><span class="ar">ظهور</span><span class="en">impressions</span></span></div>
-              <div class="cs"><span class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></span><span>CTR</span></div>
+              <div class="cs"><span class="num-v"><span data-count="11.7" data-dec="1" data-suf="%">11.7%</span></span><span><span class="ar">CTR · نسبة النقر</span><span class="en">CTR · click-through rate</span></span></div>
             </div>
           </div>
         </article>
 
         <article class="case" style="--i:2">
           <div class="case-meta">
-            <div class="case-top"><span class="case-year">2024–2025</span><span class="chip live"><span class="ar">سلة</span><span class="en">Salla</span></span><span class="chip"><span class="ar">أقمشة رجالية · مشروع منتهٍ</span><span class="en">Men’s fabrics · completed</span></span></div>
+            <div class="case-top"><span class="case-year" dir="ltr">2024–2025</span><span class="chip chip-logo"><img src="assets/logo-salla.svg" alt="سلة Salla" width="43" height="18"></span><span class="chip"><span class="ar">أقمشة رجالية · مشروع منتهٍ</span><span class="en">Men’s fabrics · completed</span></span></div>
             <h3 class="case-name"><span class="ar">الناسج</span><span class="en">Al-Nasej</span></h3>
             <div class="case-role"><span><span class="ar">العمل · نوفمبر 2024 – أبريل 2025</span><span class="en">Scope · Nov 2024 – Apr 2025</span></span><span><span class="ar">إزالة المحتوى المكرر · قالب وصف المنتجات · البيانات الوصفية · صفحات الأقسام · نصوص الصور · المدونة: مقال جديد وإعادة كتابة ثلاثة</span><span class="en">Duplicate content removed · product description template · metadata · category pages · image alt text · blog: one new article, three rewritten</span></span></div>
             <span class="note" data-note><span class="ar">← فترة أقصر بشهر، وأعلى في كل المقاييس</span><span class="en">← a month shorter, and higher on every metric</span></span>
@@ -351,8 +357,8 @@
             <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
           </div>
           <div class="audit-row">
-            <span class="ar-l"><span class="ar">صفحات المنتجات: عنوان منتج</span><span class="en">Product pages: a product title</span></span>
-            <div class="aft-wrap"><span class="bef" lang="ar"><span class="strike" data-step-strike>قهوة 250 جرام</span></span><span class="aft" data-step-after lang="ar">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span></div>
+            <span class="ar-l"><span class="ar">صفحات المنتجات: عنوان منتج</span><span class="en">Product pages: a product title (translated)</span></span>
+            <div class="aft-wrap"><span class="bef"><span class="strike" data-step-strike><span class="ar">قهوة 250 جرام</span><span class="en">Coffee 250g</span></span></span><span class="aft" data-step-after><span class="ar">قهوة مختصة إثيوبية يرغاتشيفي — تحميص فاتح 250غ</span><span class="en">Ethiopian Yirgacheffe Specialty Coffee — Light Roast 250g</span></span></div>
             <svg class="tick-svg" viewBox="0 0 26 24" aria-hidden="true"><path pathLength="1" data-step-tick d="M4 13 L10 19 L22 5"/></svg>
           </div>
           <div class="audit-row">
@@ -408,7 +414,7 @@
           <span class="note" data-note><span class="ar">← شخص واحد يقرأ متجرك، وليس شركة</span><span class="en">← one person reads your store, not an agency</span></span>
           <dl class="facts">
             <div><dt><span class="ar">التخصص</span><span class="en">Focus</span></dt><dd><span class="ar">SEO للمتاجر الإلكترونية</span><span class="en">E-commerce SEO</span></dd></div>
-            <div><dt><span class="ar">المنصات</span><span class="en">Platforms</span></dt><dd><span class="ar">سلة · زد · شوبيفاي</span><span class="en">Salla · Zid · Shopify</span></dd></div>
+            <div><dt><span class="ar">المنصات</span><span class="en">Platforms</span></dt><dd class="plats plats-sm"><span class="plat"><img src="assets/logo-salla.svg" alt="سلة Salla" width="48" height="20"></span><span class="plat"><img src="assets/logo-zid.svg" alt="زد Zid" width="74" height="20"></span><span class="plat"><img src="assets/logo-shopify.svg" alt="Shopify شوبيفاي" width="64" height="20"></span></dd></div>
             <div><dt><span class="ar">الموقع</span><span class="en">Location</span></dt><dd><span class="ar">جدة، السعودية</span><span class="en">Jeddah, Saudi Arabia</span></dd></div>
             <div><dt><span class="ar">الأدوات</span><span class="en">Tools</span></dt><dd>Search Console · Semrush · Screaming Frog</dd></div>
             <div><dt><span class="ar">اللغات</span><span class="en">Languages</span></dt><dd><span class="ar">العربية والإنجليزية</span><span class="en">Arabic and English</span></dd></div>
@@ -477,14 +483,14 @@
       </h2>
       <div class="foot-side">
         <p><span class="ar">أرسل لي رابط متجرك، وأراجع لك ثلاث صفحات أساسية مجانًا دون أي مقابل، وأرسل لك ما وجدت.</span><span class="en">Send me your store’s link and I’ll review three key pages free of charge, then send you what I found.</span></p>
-        <div><a class="btn btn-primary" data-wa data-magnet href="#contact">
+        <a class="btn btn-primary btn-block" data-wa data-magnet href="#contact">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.2-3.6A8 8 0 1 1 8.3 19z"/></svg>
           <span class="ar">اطلب مراجعة مجانية</span><span class="en">Get a free store review</span>
-        </a></div>
-        <dl class="contact-list">
-          <div class="wa-num" id="waNum" hidden><dt class="muted"><span class="ar">واتساب</span><span class="en">WhatsApp</span></dt><dd><code id="waNumTxt"></code><button class="copy" type="button" data-copy="waNumTxt"><span class="ar">نسخ</span><span class="en">Copy</span></button></dd></div>
-          <div class="wa-num"><dt class="muted"><span class="ar">البريد</span><span class="en">Email</span></dt><dd><a href="mailto:eng.sami.ps@gmail.com"><code id="mailTxt">eng.sami.ps@gmail.com</code></a><button class="copy" type="button" data-copy="mailTxt"><span class="ar">نسخ</span><span class="en">Copy</span></button></dd></div>
-          <div class="wa-num"><dt class="muted"><span class="ar">الموقع</span><span class="en">Location</span></dt><dd><span class="ar">جدة، السعودية</span><span class="en">Jeddah, Saudi Arabia</span></dd></div>
+        </a>
+        <dl class="contact-card">
+          <div class="c-row" id="waNum" hidden><dt><span class="ar">واتساب</span><span class="en">WhatsApp</span></dt><dd class="c-val"><code id="waNumTxt"></code></dd><dd class="c-act"><button class="copy" type="button" data-copy="waNumTxt"><span class="ar">نسخ</span><span class="en">Copy</span></button></dd></div>
+          <div class="c-row"><dt><span class="ar">البريد</span><span class="en">Email</span></dt><dd class="c-val"><a href="mailto:eng.sami.ps@gmail.com"><code id="mailTxt">eng.sami.ps@gmail.com</code></a></dd><dd class="c-act"><button class="copy" type="button" data-copy="mailTxt"><span class="ar">نسخ</span><span class="en">Copy</span></button></dd></div>
+          <div class="c-row"><dt><span class="ar">الموقع</span><span class="en">Location</span></dt><dd class="c-val"><span class="ar">جدة، السعودية</span><span class="en">Jeddah, Saudi Arabia</span></dd></div>
         </dl>
       </div>
     </div>
@@ -493,8 +499,10 @@
       <a class="brand" href="#top" data-scroll aria-label="Sami Shurrab">
 %%LOGO_INLINE%%
 </a>
-      <span><span class="ar">© 2026 سامي شرّاب · SEO لمتاجر سلة وزد وشوبيفاي</span><span class="en">© 2026 Sami Shurrab · SEO for Salla, Zid &amp; Shopify stores</span></span>
-      <span class="made"><span class="ar">صُنع بحب في السعودية</span><span class="en">Made with love in Saudi Arabia</span><img class="flag" src="assets/flag-sa.svg" alt="علم المملكة العربية السعودية" width="27" height="18"></span>
+      <div class="foot-meta">
+        <span><span class="ar">© 2026 سامي شرّاب · SEO لمتاجر سلة وزد وشوبيفاي</span><span class="en">© 2026 Sami Shurrab · SEO for Salla, Zid &amp; Shopify stores</span></span>
+        <span class="made"><span class="ar">صُنع بحب في السعودية</span><span class="en">Made with love in Saudi Arabia</span><img class="flag" src="assets/flag-sa.svg" alt="علم المملكة العربية السعودية · Flag of Saudi Arabia" width="27" height="18"></span>
+      </div>
       <a class="top-btn" href="#top" data-scroll>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
         <span class="ar">إلى الأعلى، حيث يجب أن يكون متجرك</span><span class="en">Back to the top, where your store belongs</span>

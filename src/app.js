@@ -47,6 +47,7 @@ function updateWA() {
   if (n && box) { box.hidden = false; $('#waNumTxt').textContent = '+' + n; }
 }
 updateWA();
+{ const q0 = document.getElementById("qTyped"); if (q0 && q0.dataset[lang()]) q0.textContent = q0.dataset[lang()]; }
 
 $$('.copy[data-copy]').forEach(btn => btn.addEventListener('click', () => {
   const src = document.getElementById(btn.dataset.copy);
@@ -196,9 +197,16 @@ menuBtn.addEventListener('click', () => (menuOpen ? closeMenu() : openMenu()));
 addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
 /* ── language ──────────────────────────────────────────────── */
+const TITLES = { ar: "سامي شرّاب | SEO لمتاجر سلة وزد وشوبيفاي", en: "Sami Shurrab | SEO for Salla, Zid & Shopify stores" };
+const inArtifact = !document.querySelector("link[rel=canonical]");
+function setTitle() { if (!inArtifact) document.title = TITLES[lang()]; }
+setTitle();
 function setLang(l) {
   root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
   store.set('sami-lang', l);
+  setTitle();
+  const q = document.getElementById('qTyped');
+  if (q && q.dataset[l]) q.textContent = q.dataset[l];
   updateWA();
   if (motion) ST.refresh();
 }
@@ -270,19 +278,22 @@ if (lenis) lenis.stop();
 const seen = (() => { try { return sessionStorage.getItem('sami-seen'); } catch (e) { return null; } })();
 try { sessionStorage.setItem('sami-seen', '1'); } catch (e) {}
 
-const qEl = $('#qTyped'), qText = qEl.textContent;
+const qEl = $('#qTyped');
+const qText = () => qEl.dataset[lang()] || qEl.textContent;
 function heroIn() {
+  const q = qText();
   const tl = G.timeline({ defaults: { ease: 'expo.out' } });
-  tl.from('#hero-h .wi', { yPercent: 115, duration: 1.2, stagger: 0.055 }, 0)
-    .from('[data-hero="fade"]', { y: 26, opacity: 0, duration: 1.1, stagger: 0.09 }, 0.25)
+  tl.fromTo('#hero-h .wi', { yPercent: 115 }, { yPercent: 0, duration: 1.2, stagger: 0.055 }, 0)
+    .fromTo('[data-hero="fade"]', { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 1.1, stagger: 0.09 }, 0.25)
     .fromTo('#hero-h .mk', { '--mk': 0 }, { '--mk': 1, duration: 0.9, ease: 'power2.inOut' }, 0.85)
-    .from('.serp', { y: 80, rotate: 5, opacity: 0, duration: 1.4 }, 0.1)
-    .from('.serp-cap', { opacity: 0, duration: 0.8 }, 0.9)
-    .from('#cue', { opacity: 0, y: -10, duration: 0.8 }, 1.2)
+    .fromTo('.serp', { y: 80, rotate: 5, opacity: 0 }, { y: 0, rotate: -1.2, opacity: 1, duration: 1.4 }, 0.1)
+    .fromTo('.serp-cap', { opacity: 0 }, { opacity: 1, duration: 0.8 }, 0.9)
+    .fromTo('#cue', { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.8 }, 1.2)
     .add(() => { qEl.textContent = ''; }, 0.55)
-    .to({ n: 0 }, { n: qText.length, duration: qText.length * 0.055, ease: 'none',
-      onUpdate() { qEl.textContent = qText.slice(0, Math.round(this.targets()[0].n)); } }, 0.6)
-    .from('#resList .res', { y: 24, opacity: 0, duration: 0.9, stagger: 0.08 }, 0.9);
+    .to({ n: 0 }, { n: q.length, duration: q.length * 0.055, ease: 'none',
+      onUpdate() { qEl.textContent = q.slice(0, Math.round(this.targets()[0].n)); },
+      onComplete() { qEl.textContent = qText(); } }, 0.6)
+    .fromTo('#resList .res', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.08 }, 0.9);
   return tl;
 }
 
@@ -293,7 +304,6 @@ intro.from('.pl-logo .lg-ami', { opacity: 0, y: 10, duration: 1 }, 0.1)
   .from('.pl-logo .lg-s', { opacity: 0, y: 6, duration: 0.9 }, 0.22)
   .to('.pl-logo .lg-mk', { scaleX: 1, duration: 0.75, ease: 'power3.inOut' }, 0.5)
   .to('.pl-logo .lg-ul', { attr: { 'stroke-dashoffset': 0 }, duration: 0.6, ease: 'power2.inOut' }, 1.05)
-  .to('.pl-cap', { opacity: 1, duration: 0.5 }, 0.95)
   .to('#pl', { clipPath: 'inset(0% 0% 100% 0%)', duration: 1.05, ease: 'expo.inOut' }, 1.75)
   .add(heroIn(), 2.0);
 if (seen) intro.timeScale(1.8);
@@ -363,7 +373,7 @@ if (finePointer) {
 $$('[data-split]').forEach(h => {
   if (h.id === 'hero-h' || h.id === 'foot-h') return;
   const tl = G.timeline({ scrollTrigger: { trigger: h, start: 'top 86%', once: true } });
-  tl.from(h.querySelectorAll('.wi'), { yPercent: 115, duration: 1.1, ease: 'expo.out', stagger: 0.045 });
+  tl.fromTo(h.querySelectorAll('.wi'), { yPercent: 115 }, { yPercent: 0, duration: 1.1, ease: 'expo.out', stagger: 0.045 });
   const m = h.querySelectorAll('.mk');
   if (m.length) tl.fromTo(m, { '--mk': 0 }, { '--mk': 1, duration: 0.9, ease: 'power2.inOut' }, 0.55);
 });
@@ -441,8 +451,8 @@ cases.forEach(c => {
   const s = $$('[data-strike]', c), m = $$('[data-mk]', c), n = $$('[data-note]', c);
   G.set(s, { '--st': 0 }); G.set(m, { '--mk': 0 }); G.set(n, { '--p': 0 });
   const tl = G.timeline({ scrollTrigger: { trigger: c, start: 'top 72%', once: true } });
-  tl.from($$('.case-top, .case-name, .case-role', c), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.08 }, 0)
-    .from($$('.ba, .case-stats, .cmp-wrap, .cmp-foot', c), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.1 }, 0.1)
+  tl.fromTo($$('.case-top, .case-name, .case-role', c), { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'expo.out', stagger: 0.08 }, 0)
+    .fromTo($$('.ba, .case-stats, .cmp-wrap, .cmp-foot', c), { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'expo.out', stagger: 0.1 }, 0.1)
     .to(s, { '--st': 1, duration: 0.7, ease: 'power2.inOut' }, 0.6)
     .to(m, { '--mk': 1, duration: 0.9, ease: 'power2.inOut' }, 1.1)
     .to(n, { '--p': 1, duration: 1.1, ease: 'power1.inOut' }, 1.5);
@@ -489,12 +499,12 @@ mm.add(DESK, () => {
       ST.create({ trigger: grid, start: 'center center', end: '+=' + rows.length * 60 + '%', pin: '#fixes', pinSpacing: true, scrub: 0.7, animation: tl,
       });
       tl.eventCallback("onUpdate", () => { const t = tl.time(); let a = 0; marks.forEach((m, i) => { if (t >= m - 0.05) a = i; }); setActive(a); });
-      G.from('#audit', { rotate: 4, y: 80, opacity: 0, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: '#fixes', start: 'top 70%', once: true } });
+      G.fromTo('#audit', { rotate: 4, y: 80, opacity: 0 }, { rotate: 0, y: 0, opacity: 1, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: '#fixes', start: 'top 70%', once: true } });
       return () => { grid.classList.remove('is-pinned'); items.forEach(it => it.classList.remove('is-on')); };
     }
     rows.forEach(r => { const tl = G.timeline({ scrollTrigger: { trigger: r, start: 'top 82%', once: true } }); rowTL(tl, r, 0); });
     write($$('[data-step-note]'), { scrollTrigger: { trigger: '.audit-foot', start: 'top 90%', once: true } });
-    ST.batch('.fix-item', { start: 'top 90%', once: true, onEnter: els => G.from(els, { y: 24, opacity: 0, duration: 0.9, ease: 'expo.out', stagger: 0.08 }) });
+    ST.batch('.fix-item', { start: 'top 90%', once: true, onEnter: els => G.fromTo(els, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: 'expo.out', stagger: 0.08, overwrite: true }) });
   });
 })();
 
@@ -524,9 +534,9 @@ mm.add(DESK, () => {
 /* ── about: the pinned photo tilts as the page moves ─────────── */
 G.fromTo('#photo', { rotate: 5, y: 50 }, { rotate: -1.5, y: -10, ease: 'none', scrollTrigger: { trigger: '#about', start: 'top bottom', end: 'bottom top', scrub: true } });
 G.fromTo('#photoImg', { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#about', start: 'top bottom', end: 'bottom top', scrub: true } });
-G.from('.photo-img', { clipPath: 'inset(100% 0% 0% 0%)', duration: 1.4, ease: 'expo.inOut', scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
-G.from('.tape', { y: -40, rotate: -22, opacity: 0, duration: 0.9, ease: 'back.out(1.6)', delay: 0.9, scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
-G.from('.photo-cap', { opacity: 0, duration: 1, delay: 1.2, scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
+G.fromTo('.photo-img', { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'expo.inOut', scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
+G.fromTo('.tape', { y: -40, rotate: -22, opacity: 0 }, { y: 0, rotate: -4, opacity: 1, duration: 0.9, ease: 'back.out(1.6)', delay: 0.9, scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
+G.fromTo('.photo-cap', { opacity: 0 }, { opacity: 1, duration: 1, delay: 1.2, scrollTrigger: { trigger: '#photo', start: 'top 80%', once: true } });
 
 /* ── footer: the desk underneath; Google finishes "sami → seo" ── */
 (() => {
